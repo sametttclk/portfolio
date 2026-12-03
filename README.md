@@ -129,7 +129,7 @@ Projeler, açık kaynak iş birlikleri veya mühendislik fırsatları için bağ
     <img src="https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" />
   </a>
   &nbsp;
-  <a href="mailto:sametcolakcmbm@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sametcolakcmbm@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Email-sametcolakcmbm%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>

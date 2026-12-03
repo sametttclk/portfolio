@@ -335,4 +335,99 @@
         if (total) total.textContent = repos.reduce((s, r) => s + r.stargazers_count, 0);
       }).catch(() => {});
   }
+
+  // Frictionless email copy + bilingual toast with direct Gmail Web action
+  const emailLinks = document.querySelectorAll('[data-copy-email], a[href^="https://mail.google.com/mail/?view=cm"]');
+  if (emailLinks.length) {
+    let toastEl = null;
+    let toastTimer = null;
+    let activeEmail = '';
+
+    const copyText = text => {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+      }
+      return fallbackCopy(text);
+    };
+
+    const fallbackCopy = text => new Promise(resolve => {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      try { document.execCommand('copy'); } catch (e) {}
+      ta.remove();
+      resolve();
+    });
+
+    const getToastCopy = () => root.lang === 'en'
+      ? { msg: 'Email copied to clipboard', action: 'Open in Gmail ↗', close: 'Close notification' }
+      : { msg: 'E-posta adresi panoya kopyalandı', action: "Gmail'de Aç ↗", close: 'Bildirimi kapat' };
+
+    const hideToast = () => {
+      if (!toastEl) return;
+      toastEl.classList.remove('show');
+      clearTimeout(toastTimer);
+    };
+
+    const scheduleHide = () => {
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 5500);
+    };
+
+    const renderToastText = () => {
+      if (!toastEl || !activeEmail) return;
+      const t = getToastCopy();
+      toastEl.querySelector('.toast-msg').textContent = t.msg;
+      toastEl.querySelector('.toast-email').textContent = activeEmail;
+      const act = toastEl.querySelector('.toast-action');
+      act.textContent = t.action;
+      act.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(activeEmail)}`;
+      toastEl.querySelector('.toast-close').setAttribute('aria-label', t.close);
+    };
+
+    const showToast = email => {
+      activeEmail = email;
+      if (!toastEl) {
+        toastEl = document.createElement('div');
+        toastEl.className = 'toast';
+        toastEl.setAttribute('role', 'status');
+        toastEl.setAttribute('aria-live', 'polite');
+        toastEl.innerHTML =
+          '<span class="toast-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>' +
+          '<span class="toast-copy"><span class="toast-msg"></span><span class="toast-email"></span></span>' +
+          '<a class="toast-action" target="_blank" rel="noopener noreferrer"></a>' +
+          '<button class="toast-close" type="button">&times;</button>';
+        toastEl.querySelector('.toast-close').addEventListener('click', hideToast);
+        toastEl.addEventListener('pointerenter', () => clearTimeout(toastTimer));
+        toastEl.addEventListener('pointerleave', scheduleHide);
+        document.body.appendChild(toastEl);
+      }
+      renderToastText();
+      requestAnimationFrame(() => toastEl.classList.add('show'));
+      scheduleHide();
+    };
+
+    document.addEventListener('langchange', () => {
+      if (toastEl && toastEl.classList.contains('show')) renderToastText();
+    });
+
+    emailLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        let email = link.dataset.copyEmail;
+        if (!email) {
+          try { email = new URL(link.href).searchParams.get('to') || ''; } catch (err) {}
+        }
+        if (!email) return;
+        e.preventDefault();
+        copyText(email).then(() => showToast(email));
+      });
+    });
+  }
 })();
