@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg_aegis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071524"/>
+      <stop offset="100%" stop-color="#030812"/>
+    </linearGradient>
+    <linearGradient id="aegis_acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="aegis_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg_aegis)"/>
+  <!-- Geospatial grid -->
+  <g stroke="#13293d" stroke-width="1">
+    <line x1="0" y1="100" x2="640" y2="100"/>
+    <line x1="0" y1="200" x2="640" y2="200"/>
+    <line x1="0" y1="300" x2="640" y2="300"/>
+    <line x1="160" y1="0" x2="160" y2="400"/>
+    <line x1="320" y1="0" x2="320" y2="400"/>
+    <line x1="480" y1="0" x2="480" y2="400"/>
+  </g>
+  <!-- Geofence polygon -->
+  <polygon points="210,120 430,105 470,225 365,265 185,230" fill="url(#aegis_glow)" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- ADS-B / AIS tracks -->
+  <polyline points="90,250 180,210 275,180 355,152 440,130" fill="none" stroke="#34d399" stroke-width="2"/>
+  <circle cx="355" cy="152" r="5" fill="#34d399"/>
+  <text x="366" y="148" font-family="'JetBrains Mono', monospace" font-size="10" fill="#6ee7b7">ADS-B // FL320</text>
+  <polyline points="140,125 225,155 290,198 370,235" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="290" cy="198" r="5" fill="#f59e0b"/>
+  <text x="200" y="216" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d">AIS // MMSI-271</text>
+  <!-- Pipeline strip -->
+  <rect x="64" y="286" width="512" height="58" rx="8" fill="#08111e" stroke="#1e3a5f"/>
+  <g font-family="'JetBrains Mono', monospace" font-size="11" text-anchor="middle">
+    <rect x="80" y="300" width="96" height="30" rx="5" fill="#0d2238" stroke="#38bdf8"/>
+    <text x="128" y="319" fill="#e2e8f0">KAFKA</text>
+    <line x1="176" y1="315" x2="206" y2="315" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="206" y="300" width="96" height="30" rx="5" fill="#0d2238" stroke="#34d399"/>
+    <text x="254" y="319" fill="#e2e8f0">FLINK CEP</text>
+    <line x1="302" y1="315" x2="332" y2="315" stroke="#34d399" stroke-width="1.5"/>
+    <rect x="332" y="300" width="96" height="30" rx="5" fill="#0d2238" stroke="#f59e0b"/>
+    <text x="380" y="319" fill="#e2e8f0">POSTGIS</text>
+    <line x1="428" y1="315" x2="458" y2="315" stroke="#f59e0b" stroke-width="1.5"/>
+    <rect x="458" y="300" width="102" height="30" rx="5" fill="#0d2238" stroke="url(#aegis_acc)"/>
+    <text x="509" y="319" fill="#e2e8f0">CESIUM COP</text>
+  </g>
+  <text x="320" y="42" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#e2e8f0" text-anchor="middle" letter-spacing="3">AEGISC2 TELEMETRY</text>
+  <text x="320" y="376" font-family="'Inter', sans-serif" font-weight="600" font-size="11.5" fill="#64748b" text-anchor="middle" letter-spacing="1.5">ADS-B / AIS STREAMING | STANAG 4774/4778 | POSTGIS COP</text>
+</svg>

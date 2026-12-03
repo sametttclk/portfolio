@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg_zt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170b1e"/>
+      <stop offset="100%" stop-color="#07050c"/>
+    </linearGradient>
+    <linearGradient id="zt_acc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg_zt)"/>
+  <!-- Concentric rings -->
+  <circle cx="170" cy="180" r="95" fill="none" stroke="#2d1e3e" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="170" cy="180" r="58" fill="#110b1c" stroke="url(#zt_acc)" stroke-width="2.5"/>
+  <!-- Shield -->
+  <path d="M170 152 L196 164 V186 C196 202 185 213 170 219 C155 213 144 202 144 186 V164 Z" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+  <path d="M160 185 L167 192 L182 175" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Security policy cards -->
+  <g font-family="'JetBrains Mono', monospace">
+    <rect x="295" y="84" width="280" height="44" rx="6" fill="#110d1d" stroke="#38bdf8"/>
+    <text x="312" y="103" font-size="11" fill="#38bdf8" font-weight="600">ABAC POLICY ENGINE</text>
+    <text x="312" y="119" font-size="10" fill="#94a3b8">Context-Aware Open Banking RBAC/ABAC</text>
+
+    <rect x="295" y="142" width="280" height="44" rx="6" fill="#110d1d" stroke="#f59e0b"/>
+    <text x="312" y="161" font-size="11" fill="#f59e0b" font-weight="600">PII / IBAN DYNAMIC MASKING</text>
+    <text x="312" y="177" font-size="10" fill="#94a3b8">TR33 **** **** **** **** **89</text>
+
+    <rect x="295" y="200" width="280" height="44" rx="6" fill="#110d1d" stroke="#34d399"/>
+    <text x="312" y="219" font-size="11" fill="#34d399" font-weight="600">HMAC-SHA256 ANTI-REPLAY</text>
+    <text x="312" y="235" font-size="10" fill="#94a3b8">Signature + Nonce + Redis Lua Bucket</text>
+
+    <rect x="295" y="258" width="280" height="44" rx="6" fill="#110d1d" stroke="#f43f5e"/>
+    <text x="312" y="277" font-size="11" fill="#fb7185" font-weight="600">ELK SIEM ANOMALY ENGINE</text>
+    <text x="312" y="293" font-size="10" fill="#94a3b8">Hash-Chained Audit Trail &amp; Alerting</text>
+  </g>
+  <!-- Connecting lines -->
+  <g stroke="#475569" stroke-width="1.2">
+    <line x1="228" y1="158" x2="295" y2="106"/>
+    <line x1="228" y1="175" x2="295" y2="164"/>
+    <line x1="228" y1="190" x2="295" y2="222"/>
+    <line x1="228" y1="204" x2="295" y2="280"/>
+  </g>
+  <text x="320" y="44" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#e2e8f0" text-anchor="middle" letter-spacing="3">ZERO-TRUST API SHIELD</text>
+  <text x="320" y="372" font-family="'Inter', sans-serif" font-weight="600" font-size="11.5" fill="#64748b" text-anchor="middle" letter-spacing="1.5">OPEN BANKING GATEWAY | ABAC | HMAC-SHA256 | SIEM</text>
+</svg>

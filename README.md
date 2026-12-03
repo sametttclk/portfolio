@@ -4,7 +4,7 @@
 
 ### Backend Architecture • Distributed Systems • Simulation Systems • Applied AI
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-sametttclk.github.io%2Fportfolio-00c853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sametttclk.github.io/portfolio/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-sametttclk.github.io-00c853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sametttclk.github.io/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![Vanilla JS](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -13,12 +13,12 @@
 
 <br/>
 
-<a href="https://sametttclk.github.io/portfolio/">
+<a href="https://sametttclk.github.io/">
   <img src="assets/img/preview.png" alt="Samet Çolak - Engineering Portfolio Live Preview" width="100%" style="border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,0.65);" />
 </a>
 
 <p align="center">
-  <b>🔗 <a href="https://sametttclk.github.io/portfolio/">Canlı Web Sitesini Ziyaret Edin (Visit Live Site)</a></b>
+  <b>🔗 <a href="https://sametttclk.github.io/">Canlı Web Sitesini Ziyaret Edin (Visit Live Site)</a></b>
 </p>
 
 </div>
@@ -72,7 +72,7 @@ Aşağıdaki tablo projenin modüler dizin organizasyonunu ve her bir bileşenin
   `#030508` (deep space void) zemin üzerinde 3 katmanlı derinlik paralaksına sahip ~140 parçacıklı yıldız alanı, sinüs dalgalı ışıma (twinkle) efekti ve 180 saniyelik ultra-yavaş yörünge geometri katmanı içerir. `prefers-reduced-motion` kullanıcı tercihine duyarlıdır.
 
 - **🎯 Kategori Bazlı Anlık Proje Filtreleme:**
-  Projeler `Tümü (All)`, `Backend & Java`, `Yapay Zeka & Veri Bilimi (AI)` ve `Simülasyon & Masaüstü` kategorileri arasında DOM animasyonları ile gecikmesiz filtrelenir.
+  Projeler `Tümü (All)`, `Savunma & Simülasyon (Defense & C2)`, `Bankacılık & Güvenlik (FinTech & Security)` ve `Kurumsal & Yapay Zeka (Enterprise & AI)` kategorileri arasında DOM animasyonları ile gecikmesiz filtrelenir.
 
 - **💼 Müstakil Hizmetler Modülü (`consulting.html`):**
   Kurumsal iş birlikleri ve freelance mühendislik talepleri için ayrılmış, yetkinlikleri ve somut proje çıktılarını (proof of work) listeleyen bağımsız hizmet sayfası.
@@ -85,8 +85,8 @@ Projeyi bilgisayarınızda yerel olarak çalıştırmak için harici bir derleme
 
 ```bash
 # 1. Depoyu klonlayın
-git clone https://github.com/sametttclk/portfolio.git
-cd portfolio
+git clone https://github.com/sametttclk/sametttclk.github.io.git
+cd sametttclk.github.io
 
 # 2. Herhangi bir yerel statik sunucu ile yayına alın:
 

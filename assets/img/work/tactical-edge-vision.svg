@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg_edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#04070e"/>
+    </linearGradient>
+    <linearGradient id="edge_acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg_edge)"/>
+  <!-- Sensor frame -->
+  <rect x="70" y="72" width="310" height="205" rx="8" fill="#080e1a" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Corner brackets inside frame -->
+  <g stroke="#22d3ee" stroke-width="2" fill="none">
+    <path d="M125 135 V115 H145"/>
+    <path d="M215 115 H235 V135"/>
+    <path d="M125 190 V210 H145"/>
+    <path d="M215 210 H235 V190"/>
+  </g>
+  <rect x="125" y="115" width="110" height="95" fill="rgba(34,211,238,0.08)"/>
+  <text x="128" y="108" font-family="'JetBrains Mono', monospace" font-size="10" fill="#22d3ee">UAV_CLASS 0.96 [18ms]</text>
+  <g stroke="#f43f5e" stroke-width="2" fill="none">
+    <path d="M262 162 V146 H278"/>
+    <path d="M332 146 H348 V162"/>
+    <path d="M262 222 V238 H278"/>
+    <path d="M332 238 H348 V222"/>
+  </g>
+  <rect x="262" y="146" width="86" height="92" fill="rgba(244,63,94,0.08)"/>
+  <text x="264" y="139" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fb7185">VEH_04 0.92</text>
+  <!-- Lock-free ring buffer & pipeline on right -->
+  <circle cx="495" cy="148" r="54" fill="none" stroke="#1e293b" stroke-width="10"/>
+  <circle cx="495" cy="148" r="54" fill="none" stroke="url(#edge_acc)" stroke-width="10" stroke-dasharray="190 160"/>
+  <text x="495" y="144" font-family="'JetBrains Mono', monospace" font-size="11" fill="#e2e8f0" text-anchor="middle" font-weight="600">SPSC RING</text>
+  <text x="495" y="161" font-family="'JetBrains Mono', monospace" font-size="10" fill="#22d3ee" text-anchor="middle">LOCK-FREE</text>
+  <rect x="418" y="222" width="154" height="55" rx="6" fill="#091120" stroke="#334155"/>
+  <text x="495" y="244" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34d399" text-anchor="middle">&lt; 35 ms ONNX</text>
+  <text x="495" y="264" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8" text-anchor="middle">ZeroMQ • RabbitMQ</text>
+  <!-- Bottom bar -->
+  <rect x="70" y="294" width="500" height="44" rx="6" fill="#080d18" stroke="#1e293b"/>
+  <text x="320" y="320" font-family="'JetBrains Mono', monospace" font-size="12" fill="#cbd5e1" text-anchor="middle">C++17/20 • OpenCV • ONNX Runtime • Store-and-Forward</text>
+  <text x="320" y="42" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#e2e8f0" text-anchor="middle" letter-spacing="3">TACTICALEDGE VISION</text>
+  <text x="320" y="374" font-family="'Inter', sans-serif" font-weight="600" font-size="11.5" fill="#64748b" text-anchor="middle" letter-spacing="1.5">DETERMINISTIC EDGE AI SENSOR NODE</text>
+</svg>
