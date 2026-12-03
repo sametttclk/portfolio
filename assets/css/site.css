@@ -226,24 +226,6 @@ h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); font-weight: 700; letter-spacing: 
 .badge.defense { color: #7dd3fc; border-color: rgba(56, 189, 248, .48); background: rgba(56, 189, 248, .1); }
 .badge.fintech { color: #c4b5fd; border-color: rgba(167, 139, 250, .48); background: rgba(167, 139, 250, .1); }
 
-/* Live Web Demos strip */
-.live-demos { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
-.live-demos-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem 1rem; margin-bottom: 1rem; }
-.live-demos-head h3 { display: inline-flex; align-items: center; gap: .5rem; font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; }
-.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; box-shadow: 0 0 0 4px rgba(52, 211, 153, .18); }
-.live-demos-sub { font-size: .82rem; color: var(--mute); }
-.live-demos-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
-.demo-tile {
-  display: flex; flex-direction: column; gap: .35rem; padding: .9rem 1rem;
-  text-decoration: none; border-radius: 10px; border: 1px solid var(--line);
-  background: rgba(15, 23, 42, 0.55); transition: border-color .2s, background .2s, transform .2s;
-}
-.demo-tile:hover { border-color: rgba(108, 196, 180, .55); background: rgba(15, 23, 42, 0.85); transform: translateY(-2px); }
-.demo-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
-.demo-top strong { font-size: .95rem; font-weight: 600; color: var(--ink); }
-.demo-tag { font: 600 .68rem/1 "JetBrains Mono", monospace; padding: .2rem .45rem; border-radius: 999px; color: #6ee7b7; border: 1px solid rgba(52, 211, 153, .45); background: rgba(16, 185, 129, .1); }
-.demo-tile p { font-size: .82rem; line-height: 1.45; color: var(--mute); }
-
 .chips { display: flex; flex-wrap: wrap; gap: .3rem; }
 .chips li { display: inline-flex; align-items: center; gap: .3rem; padding: .12rem .5rem; font-size: .72rem; color: #c6d2da; border: 1px solid var(--line); border-radius: 999px; background: rgba(255, 255, 255, .03); }
 .chips img { width: 13px; height: 13px; }
@@ -365,7 +347,6 @@ h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); font-weight: 700; letter-spacing: 
   .card { grid-template-columns: 1fr; gap: .9rem; }
   .card::before { inset: 0 -1rem; }
   #grid > .card.feature { grid-column: 1 / -1; }
-  .live-demos-grid { grid-template-columns: 1fr; }
   .thumb { width: 100%; height: auto; aspect-ratio: 16 / 9; }
   .job summary { flex-wrap: wrap; padding-inline: .9rem; }
   .job summary .job-title { flex-basis: calc(100% - 68px - 1rem); }
